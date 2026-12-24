@@ -200,7 +200,7 @@ flowchart LR
 Refreshed daily by a [workflow](.github/workflows/recent-activity.yml).
 
 <!--START_ACTIVITY-->
-_No recent public activity._
+- [harshit-05/RAG_QA_System](https://github.com/harshit-05/RAG_QA_System): ci: add two trivy ignores its database learned of late (2026-12-23)
 <!--END_ACTIVITY-->
 
 <picture>
